@@ -56,7 +56,9 @@ timeoutlogic/            行动超时逻辑
 
 ## 联系
 
-Telegram：[@xuzongbin001](https://t.me/xuzongbin001) · Email：masterai918@gmail.com
+Telegram：[@xuzongbin001](https://t.me/xuzongbin001) ·
+
+Email：masterai918@gmail.com
 
 ![Stars](https://img.shields.io/github/stars/masterai-top/TexasHoldem-Poker-AI-HeadsUp-Engine?style=social)
 ![Last Commit](https://img.shields.io/github/last-commit/masterai-top/TexasHoldem-Poker-AI-HeadsUp-Engine)
