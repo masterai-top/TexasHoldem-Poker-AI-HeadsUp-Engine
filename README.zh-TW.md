@@ -30,4 +30,8 @@ MasterAI 是線上 README 展示的德州撲克博弈 AI 專案，研究 CFR、�
 ![CFR 德州撲克AI對戰截圖 3](https://github.com/user-attachments/assets/3d473e19-db23-4cf2-a4d2-50d73cb8ab77)
 ![德州AI源碼對戰截圖 4](https://github.com/user-attachments/assets/3fd8c2d9-8dde-42a9-a82f-1f8677610735)
 
-Telegram：[@xuzongbin001](https://t.me/xuzongbin001) · Email：masterai918@gmail.com
+## 联系
+
+Telegram：[@xuzongbin001](https://t.me/xuzongbin001) · 
+
+Email：masterai918@gmail.com
